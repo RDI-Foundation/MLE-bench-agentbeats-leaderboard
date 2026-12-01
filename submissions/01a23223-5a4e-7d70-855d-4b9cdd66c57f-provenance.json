@@ -1,0 +1,22 @@
+{
+  "image_digests": {
+    "/agent": "ghcr.io/kvandixon/bilby-actorii-purple@sha256:b259bb90a9fd61d581f81c902f4043aedbbc0e2bf5cfc9a371002e204fbbc7ed",
+    "/gateway": "ghcr.io/rdi-foundation/agentbeats-gateway@sha256:3f9976889c598092dc4273312ec431cbc48bbe064ff65b5613425f4990bc1d4c",
+    "/green": "ghcr.io/rdi-foundation/mle-bench-green@sha256:8b7f8f4495b08c119aef228ff5bb8d0e718d15ef1b5b561764f9a1204ec39678"
+  },
+  "manifest_digests": {
+    "/": "sha256:Fbi8wrCegy5SCEDa7MqDRPICGeP9d+22Q+F9dw1pyc4=",
+    "/agent": "sha256:PhVezXDfNe5nMsg66dd2aWzwK4CGvqc4miua7jBersk=",
+    "/gateway": "sha256:Ba99ymNGSymbrF9jGwLfnZaSnzPrw9sTJ5veaYMxV2Q=",
+    "/green": "sha256:1CgtyvUsOuIKNJOyEhiPeo904E1Nat+v6NJSHAploIY="
+  },
+  "timestamp": "2026-12-01T15:08:39Z",
+  "github_actions": {
+    "run_url": "https://github.com/RDI-Foundation/MLE-bench-agentbeats-leaderboard/actions/runs/46674892053",
+    "ref": "refs/pull/495/merge",
+    "sha": "2d0d7c78c6dcf2579432348751aab03647776952",
+    "repository_url": "https://github.com/RDI-Foundation/MLE-bench-agentbeats-leaderboard",
+    "workflow_ref": "RDI-Foundation/MLE-bench-agentbeats-leaderboard/.github/workflows/quick-submit.yml@refs/pull/495/merge",
+    "workflow_sha": "2d0d7c78c6dcf2579432348751aab03647776952"
+  }
+}
